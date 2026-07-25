@@ -2,7 +2,7 @@
 
 > A responsive one-page agency website built for the Digital Heroes Web Development internship task.
 
-**Live demo →** [your-url.vercel.app](https://your-url.vercel.app)
+**Live demo →** [northpeak-digital-rust.vercel.app](https://northpeak-digital-rust.vercel.app/)
 
 ## About
 
